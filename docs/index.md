@@ -18,6 +18,9 @@ hero:
     - theme: alt
       text: Markets Directory
       link: https://www.trade-dialer.com/markets
+    - theme: alt
+      text: Use in AI Assistants
+      link: /mcp-server
 
 features:
   - icon: 🌍
@@ -32,6 +35,10 @@ features:
   - icon: 📅
     title: Holiday Aware
     details: Never be surprised by a closed market — we track holidays for all exchanges
+  - icon: 🤖
+    title: In Your AI Assistant
+    details: Ask Claude, ChatGPT or Cursor if a market is open, through our free MCP server
+    link: /mcp-server
 ---
 
 ## What is Trade Dialer?
