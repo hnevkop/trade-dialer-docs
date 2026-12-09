@@ -52,6 +52,7 @@ export default defineConfig({
     nav: [
       { text: 'Home', link: '/' },
       { text: 'Guides', link: '/how-it-works' },
+      { text: 'AI Assistants', link: '/mcp-server' },
       { text: 'Trade Dialer', link: 'https://www.trade-dialer.com' }
     ],
 
@@ -72,6 +73,12 @@ export default defineConfig({
           { text: 'Market Holidays', link: '/holidays' },
           { text: 'Early Close Days', link: '/early-closes' },
           { text: 'Trading Hours & Overlaps', link: '/market-hours' }
+        ]
+      },
+      {
+        text: 'Integrations',
+        items: [
+          { text: 'AI Assistants (MCP)', link: '/mcp-server' }
         ]
       }
     ],

@@ -32,6 +32,7 @@ Trade Dialer tracks **36 indices** across **17+ exchanges** worldwide:
 - [Global Timezones](/docs/timezones.md) — Trading timezones explained
 - [Market Holidays](/docs/holidays.md) — Holiday calendars for all exchanges
 - [Trading Hours & Overlaps](/docs/market-hours.md) — When markets are open simultaneously
+- [AI Assistants (MCP)](/docs/mcp-server.md) — Ask Claude, ChatGPT, Cursor or VS Code about market hours through the free MCP server
 
 ## Development
 
