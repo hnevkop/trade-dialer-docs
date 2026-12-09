@@ -27,7 +27,7 @@ https://mcp.trade-dialer.com/mcp
 | **Cost** | Free |
 | **Rate limit** | About 60 requests per minute per client |
 | **MCP Registry** | [`com.trade-dialer/market-hours`](https://registry.modelcontextprotocol.io/v0.1/servers?search=com.trade-dialer/market-hours) |
-| **Glama** | [glama.ai/mcp/connectors/com.trade-dialer/market-hours](https://glama.ai/mcp/connectors/com.trade-dialer/market-hours) |
+| **Glama** | [glama.ai/mcp/connectors/com.trade-dialer.mcp/trade-dialer](https://glama.ai/mcp/connectors/com.trade-dialer.mcp/trade-dialer) |
 
 ## Setup
 
