@@ -26,6 +26,7 @@ https://mcp.trade-dialer.com/mcp
 | **Authentication** | None: no account, sign-in or API key |
 | **Cost** | Free |
 | **Rate limit** | About 60 requests per minute per client |
+| **MCP Registry** | [`com.trade-dialer/market-hours`](https://registry.modelcontextprotocol.io/v0.1/servers?search=com.trade-dialer/market-hours) |
 
 ## Setup
 
