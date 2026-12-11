@@ -55,6 +55,12 @@ See [MCP in Claude Code](https://code.claude.com/docs/en/mcp).
 2. Name it *Trade Dialer*, paste the server URL and set authentication to **No authentication**.
 3. Confirm, create it as a plugin and install it.
 
+<video controls muted playsinline preload="none" width="100%" poster="/media/chatgpt-demo-poster.jpg" src="/media/chatgpt-demo.mp4">
+  Demo: adding Trade Dialer to ChatGPT and asking about NYSE, DAX, Asian markets and Tokyo holidays.
+</video>
+
+*Demo (3 min, no sound): adding the server, then asking about the NYSE, the DAX, Asian markets and Tokyo holidays.*
+
 Availability depends on your plan and workspace settings. See [OpenAI's guide](https://developers.openai.com/api/docs/guides/custom-mcp-server).
 
 ### Cursor
