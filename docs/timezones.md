@@ -18,8 +18,9 @@ This gets confusing fast.
 
 Trade Dialer automatically converts all market times to your local timezone.
 
-![Timezone Conversion](/images/timezone-conversion.png)
-<!-- SCREENSHOT: Shows a market with countdown, caption: "A trader in London sees when NYSE opens in London time" -->
+![One day, two clocks: New York and Prague](/images/timezone-conversion.png)
+
+Every market page draws the market's day twice, on its clock and on yours. Here a visitor in Prague sees that the NYSE session, 09:30–16:00 in New York, runs from 15:30 to 22:00 their time.
 
 When you see "Opens in 2h 34m", that's 2 hours and 34 minutes from **right now, wherever you are**.
 
@@ -98,8 +99,7 @@ During those 3 weeks, the time difference between New York and London is 4 hours
 
 Most markets trade Monday through Friday. But the Saudi stock exchange (Tadawul) trades **Sunday through Thursday** because Friday is the Islamic holy day.
 
-![Saudi Weekend](/images/saudi-weekend.png)
-<!-- SCREENSHOT: Tadawul showing "Opens Sunday" on Friday/Saturday -->
+![Tadawul on a Friday: opens Sunday 10:00](/images/saudi-weekend.png)
 
 ### India: Half-Hour Offset
 

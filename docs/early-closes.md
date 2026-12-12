@@ -20,28 +20,27 @@ On early close days, markets open at their regular time but close several hours 
 
 ## How It's Displayed
 
-### On Exchange Tiles
+### On the Dashboard
 
-- **Status badge**: Shows "EARLY CLOSE" instead of "TRADING" when the market is open on an early close day
-- **Trading Hours section**: Displays an amber alert with the adjusted close time
-- **Early Closes dropdown**: Lists all upcoming early close days (similar to Holidays)
+- **Market row**: the day bar ends at the early close, and the countdown counts down to it
+- **Market page**: the hours, holidays and early closes are one tap away from the row
 
 ### On "Is X Open?" Pages
 
-- **Today's Early Close alert**: Amber box showing the early close time and reason
-- **Upcoming Early Closes section**: Lists future early close days with dates and times
+- **The status line** says so: "Early close, Christmas Eve · closes 13:00 New York"
+- **This week** marks the shortened day with its close time
+- **Upcoming early closes** lists future early close days with dates and times
 
 ## Visual Indicators
 
-Early close information uses an **amber/orange color theme** to distinguish it from:
+Early closes use the **amber** of "closing", the same colours as everywhere on Trade Dialer:
 
 | Color | Status |
 |-------|--------|
-| **Green** | Market open/trading |
-| **Amber/Orange** | Early close day |
-| **Yellow** | Lunch break (Asian markets) |
-| **Blue** | Market closed/sleeping |
-| **Red** | Closes soon |
+| **Green** | Market open |
+| **Amber** | Closing within the hour, early close, or lunch break |
+| **Blue** | Opening within the hour |
+| **Red** | Closed or holiday |
 
 ## Data Sources
 

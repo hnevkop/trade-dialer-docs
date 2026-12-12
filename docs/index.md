@@ -4,7 +4,7 @@ layout: home
 hero:
   name: "Trade Dialer"
   text: "Global Stock Market Tracker"
-  tagline: Live market status, countdowns, and index values for 20+ exchanges worldwide
+  tagline: Live market status, countdowns, and index values for 25 exchanges worldwide
   image:
     light: /hero-dial-light.svg
     dark: /hero-dial-dark.svg
@@ -52,7 +52,6 @@ Trade Dialer helps you track when stock markets around the world open and close.
 - **Holiday calendars** — Never be surprised by a closed market
 
 ![Trade Dialer Dashboard](/images/dashboard-main.png)
-<!-- SCREENSHOT: Main dashboard showing multiple markets -->
 
 ## Supported Markets
 
