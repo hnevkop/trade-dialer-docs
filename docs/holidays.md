@@ -6,12 +6,11 @@ Stock exchanges close for public holidays, and these vary significantly around t
 
 When a market is closed for a holiday, you'll see:
 
-![Holiday Display](/images/holiday-closed.png)
-<!-- SCREENSHOT: Exchange card showing "Closed - Thanksgiving Day" -->
+![NYSE on Christmas Day](/images/holiday-closed.png)
 
-- The market card shows as **closed** (gray)
-- The **holiday name** is displayed
-- The **countdown** shows when the market will reopen (skipping the holiday)
+- The market shows as **closed** (red), with "Holiday" on its dashboard row
+- The **holiday name** is displayed: "Christmas Day · opens Mon 09:30 New York"
+- The **countdown** shows when the market will reopen (skipping the holiday and the weekend)
 
 ## Holiday Calendars by Region
 

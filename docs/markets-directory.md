@@ -2,45 +2,27 @@
 
 Trade Dialer offers two ways to explore global markets beyond the main dashboard:
 
-1. **Markets Directory** — Browse all supported markets organized by region
+1. **Markets Directory** — Every index with its exchange and hours, by region
 2. **"Is [Market] Open Now?" Pages** — Dedicated pages for each exchange
+3. **Index pages** — Pages for the S&P 500, Dow Jones, Nasdaq-100, FTSE 100, DAX and Nikkei 225
 
 ## Markets Directory
 
-Visit [trade-dialer.com/markets](https://www.trade-dialer.com/markets) to see all supported exchanges organized by region.
+Visit [trade-dialer.com/markets](https://www.trade-dialer.com/markets) for a calm reference list: every index Trade Dialer tracks, with its exchange, regular hours in local time and trading days. It has no live status; for that, use the dashboard.
 
 ![Markets Directory](/images/markets-directory.png)
-<!-- SCREENSHOT: Markets directory page showing regional groupings -->
 
 ### What You'll Find
 
-The directory organizes all 25 exchanges into three regions:
+The directory lists 33 indices across 25 exchanges in three regions:
 
 - **Americas** — NYSE, NASDAQ, TSX, BMV, B3
 - **Europe & Africa** — LSE, XETRA, Euronext, and more
 - **Asia-Pacific** — Tokyo, Hong Kong, Shanghai, and more
 
-Click any market to go directly to its dedicated status page.
+Click an index to open its page (or its exchange's page), or an exchange to open the exchange's page. Lunch breaks are listed with the hours, and markets with other trading days (Tadawul, Sunday to Thursday) say so.
 
-### 24-Hour Trading Timeline
-
-The Markets Directory features an interactive timeline showing when all markets are open throughout a 24-hour UTC day.
-
-![Markets Timeline](/images/markets-timeline.png)
-<!-- SCREENSHOT: 24-hour trading timeline showing all markets -->
-
-**Timeline Features:**
-- **Visual trading hours** — See each market's trading session as a colored bar
-- **Regional color coding** — Asia-Pacific (green), Europe & Africa (purple), Americas (blue)
-- **Current time indicator** — Red vertical line shows your current time
-- **Lunch breaks** — Yellow segments show markets with lunch breaks (e.g., Tokyo, Hong Kong)
-- **UTC reference** — Hours displayed in UTC for easy global comparison
-- **Quick links** — Click any market to view its dedicated status page
-
-The timeline helps you quickly identify:
-- Which markets are currently open
-- Market session overlaps (busiest trading periods)
-- When your target market opens relative to others
+The directory ends with guides that cover several exchanges: whether the US market is open, US overnight trading and after-hours.
 
 ### Quick Navigation
 
@@ -60,58 +42,44 @@ Each exchange has a dedicated page that answers the simple question: **Is this m
 Visit [trade-dialer.com/is-nyse-open-now](https://www.trade-dialer.com/is-nyse-open-now)
 
 ![Is NYSE Open Page](/images/is-market-open-page.png)
-<!-- SCREENSHOT: Is NYSE Open Now page showing status, countdown, prices -->
 
 ### What Each Page Shows
 
 Every dedicated market page includes:
 
-#### 1. Live Status Banner
+#### 1. The Answer
 
-A clear YES or NO answer with color coding:
-- **Green** — Market is OPEN
-- **Red** — Market is CLOSED
+"Yes. NYSE is open." or "No. NYSE is closed." in large type, coloured by status, with a line saying when the session ends or the market opens, in the market's time and yours.
 
-#### 2. Countdown Timer
+#### 2. Countdowns
 
-A large countdown showing exactly when the market opens or closes:
+A large countdown to the next open or close. US markets get a second one for the extended session running now or next (pre-market, after-hours or overnight).
 
-```
-Market Opens In
-02:34:15
-```
+#### 3. The Day on a 24-Hour Dial
 
-or
+The market's sessions today on a dial in its own time, with the open, close and extended sessions marked and a needle for now.
 
-```
-Market Closes In
-04:15:30
-```
+#### 4. One Day, Two Clocks
 
-#### 3. Live Index Prices
+The market's day drawn twice, on its clock and on yours, so you see at once when its session falls in your day.
 
-Current values for the exchange's major indices:
-- Price/value
-- Daily change (points and percentage)
-- Links to detailed charts on Yahoo Finance
+![One day, two clocks](/images/timezone-conversion.png)
 
-#### 4. Trading Hours
+#### 5. Sessions and This Week
 
-Clear display of:
-- Opening time (local exchange time)
-- Closing time (local exchange time)
-- Trading days (visual week calendar)
+Cards for each session (for the US: overnight, pre-market, regular, after-hours) and the week ahead, day by day, with holidays and early closes marked.
 
-![Trading Days Display](/images/trading-days.png)
-<!-- SCREENSHOT: Week display showing Mon-Fri highlighted, Sat-Sun grayed out -->
+![This week](/images/trading-days.png)
 
-#### 5. Upcoming Holidays
+#### 6. Latest Prices, Holidays and About
 
-The next 5 market holidays for that exchange, so you can plan ahead.
+The exchange's indices with their latest value, the upcoming holidays and early closes, and a short description of the exchange.
 
-#### 6. About This Exchange
+## Index Pages
 
-Brief description of the exchange and what indices it hosts.
+The S&P 500, Dow Jones, Nasdaq-100, FTSE 100, DAX and Nikkei 225 have their own pages, e.g. [/nasdaq-100-trading-hours](https://www.trade-dialer.com/nasdaq-100-trading-hours). They open like their exchange's page, answered for the index ("Yes. NASDAQ-100 is open."), and add questions about the index (when it is calculated, whether it trades at night) and links to the other index pages.
+
+![Nasdaq-100 trading hours page](/images/index-page.png)
 
 ---
 
@@ -164,18 +132,11 @@ Brief description of the exchange and what indices it hosts.
 
 ### Favorites
 
-Click the star icon to add a market to your favorites. Favorited markets appear first on the main dashboard.
+Click the star next to the answer to add a market to your favourites. Your first starred market becomes **Your market** on the dashboard, and the Favourites view lists only starred markets.
 
-![Favorite Button](/images/favorite-star.png)
-<!-- SCREENSHOT: Star icon on market page -->
+### Related Markets
 
-### Explore Other Markets
-
-Each page includes quick links to browse markets by region, making it easy to explore related exchanges.
-
-### Link to Live Dashboard
-
-Every dedicated page includes a button to return to the full dashboard where you can see all markets at once.
+Each page links to other markets in the same region and to the regions in the directory.
 
 ---
 
@@ -188,6 +149,7 @@ Every dedicated page includes a button to return to the full dashboard where you
 | Find a specific market | Markets directory `/markets` |
 | Get detailed info on one market | Dedicated page for that market |
 | See all markets in a region | Directory with region anchor |
+| Look up an index's exchange and hours | Markets directory `/markets` |
 
 ---
 

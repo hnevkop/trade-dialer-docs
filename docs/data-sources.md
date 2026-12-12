@@ -37,22 +37,18 @@ Trade Dialer automatically switches to **live index data** from Yahoo Finance wh
 2. The foreign market is open
 3. Yahoo Finance data is available for that index
 
-![Data Source Switching](/images/data-source-fallback.png)
-<!-- SCREENSHOT: Showing index with fallback data -->
+![Nikkei 225 price card with the index value from Yahoo Finance](/images/data-source-fallback.png)
 
 ## Visual Indicators
 
-Trade Dialer clearly shows where your data is coming from:
+Each price card on a market page says where its value comes from, on the line under the price:
 
-![Live Status Indicators](/images/live-indicators.png)
-<!-- SCREENSHOT: Cards showing different status indicators -->
-
-| Indicator | Meaning |
-|-----------|---------|
-| 🟢 **Live** (green pulse) | Real-time ETF data during US market hours |
-| 🔵 **Index Live** (blue pulse) | Live index data from Yahoo Finance fallback |
-| ⚪ **At close** (gray) | Last session's closing price |
-| 🇺🇸 **Closed** (gray badge) | US market closed, showing last ETF price |
+| Label | Meaning |
+|-------|---------|
+| *(no label)* | Live ETF price during US market hours |
+| **Index · ^N225 via Yahoo Finance** | Live index value from the Yahoo Finance fallback (links to the quote) |
+| **as of … close** | The last regular session's closing price |
+| **US close** | US-listed proxy while the US market is closed, with no fallback: the last US session's price |
 
 ## Complete Symbol Reference
 
@@ -117,7 +113,7 @@ When viewing fallback data, you'll notice:
 
 1. **Local currency values** — JPY for Nikkei, HKD for Hang Seng, etc.
 2. **Index points** — Actual index level, not ETF price
-3. **Blue "Index Live" indicator** — Shows data is from the local market
+3. **"Index · … via Yahoo Finance" label** — Shows data is from the local market
 4. **Yahoo Finance link** — Click to verify the source
 
 ## Indices Without Fallback
@@ -127,7 +123,7 @@ Some indices don't have reliable Yahoo Finance data (marked with "—" in the ta
 - **TOPIX** — No Yahoo Finance feed available
 - **SMIM** — No Yahoo Finance feed available
 
-For these indices, when the US market is closed, you'll see the 🇺🇸 **Closed** badge indicating the data is from the last US trading session.
+For these indices, when the US market is closed, the price card is labelled **US close**: the data is from the last US trading session.
 
 ## Benefits of This System
 
