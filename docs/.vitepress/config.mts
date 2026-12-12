@@ -24,7 +24,7 @@ export default defineConfig({
     ['meta', { property: 'og:type', content: 'website' }],
     ['meta', { property: 'og:title', content: 'Trade Dialer Documentation' }],
     ['meta', { property: 'og:description', content: 'Learn about global stock market hours, timezones, holidays, and trading overlaps. Documentation for Trade Dialer.' }],
-    ['meta', { property: 'og:image', content: 'https://hnevkop.github.io/trade-dialer-docs/trade-dialer.png' }],
+    ['meta', { property: 'og:image', content: 'https://hnevkop.github.io/trade-dialer-docs/og-card.png' }],
     ['meta', { property: 'og:site_name', content: 'Trade Dialer Docs' }],
 
     // Twitter Card
