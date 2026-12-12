@@ -6,8 +6,9 @@ hero:
   text: "Global Stock Market Tracker"
   tagline: Live market status, countdowns, and index values for 20+ exchanges worldwide
   image:
-    src: /trade-dialer.png
-    alt: Trade Dialer
+    light: /hero-dial-light.svg
+    dark: /hero-dial-dark.svg
+    alt: 24-hour dial with the trading sessions of Tokyo, Frankfurt, New York and the US overnight session
   actions:
     - theme: brand
       text: Get Started

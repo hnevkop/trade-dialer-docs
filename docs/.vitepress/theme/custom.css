@@ -1,96 +1,373 @@
-/* JetBrains Mono as primary font */
+/*
+ * Graphite: the look of trade-dialer.com since its 2026 redesign. Graphite ground, hairline
+ * borders, square corners, no glows; JetBrains Mono for text and data, Inter Tight 500 for
+ * headlines. Colours are the site's tokens (trade-dialer-fe src/design/tokens.ts).
+ */
+
+/* ---------- Fonts, self-hosted (docs/public/fonts) ---------- */
+
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('/fonts/JetBrainsMono-Regular.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url('/fonts/JetBrainsMono-Medium.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url('/fonts/JetBrainsMono-SemiBold.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'Inter Tight';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url('/fonts/InterTight-Medium-latin.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329,
+    U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: 'Inter Tight';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url('/fonts/InterTight-Medium-latin-ext.woff2') format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329,
+    U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+/* Arial resized to Inter Tight Medium, so headlines don't move when the web font arrives */
+@font-face {
+  font-family: 'Inter Tight Fallback';
+  src: local('Arial'), local('ArialMT'), local('Liberation Sans'), local('Helvetica');
+  size-adjust: 97.98%;
+  ascent-override: 98.87%;
+  descent-override: 24.62%;
+  line-gap-override: 0%;
+}
+
+/* ---------- Tokens ---------- */
+
 :root {
-  --vp-font-family-base: 'JetBrains Mono', monospace;
-  --vp-font-family-mono: 'JetBrains Mono', monospace;
+  --td-display: 'Inter Tight', 'Inter Tight Fallback', system-ui, sans-serif;
+  --vp-font-family-base: 'JetBrains Mono', ui-monospace, monospace;
+  --vp-font-family-mono: 'JetBrains Mono', ui-monospace, monospace;
 
-  /* Trade Dialer brand colors */
-  --vp-c-brand-1: #3b82f6;
-  --vp-c-brand-2: #2563eb;
-  --vp-c-brand-3: #1d4ed8;
-
-  /* Softer backgrounds */
-  --vp-c-bg: #ffffff;
-  --vp-c-bg-soft: #f8fafc;
-  --vp-c-bg-mute: #f1f5f9;
+  /* Light theme */
+  --td-ground: #f6f5f1;
+  --td-surface: #ffffff;
+  --td-raised: #eeede8;
+  --td-line: #cfcdc6;
+  --td-hair: #e4e2dc;
+  --td-ink: #17191b;
+  --td-ink-muted: #4f5357;
+  --td-ink-label: #5f6368;
+  --td-open: #13804b;
+  --td-closing: #9a5b00;
+  --td-opening: #1f5fd1;
+  --td-closed: #c23b3b;
+  --td-overnight: #6a4fd0;
 }
 
 .dark {
-  --vp-c-bg: #0f0f0f;
-  --vp-c-bg-soft: #1a1a1a;
-  --vp-c-bg-mute: #252525;
+  --td-ground: #17191b;
+  --td-surface: #1e2124;
+  --td-raised: #25282b;
+  --td-line: #3a3e42;
+  --td-hair: #2a2d30;
+  --td-ink: #ecebe7;
+  --td-ink-muted: #a3a8ac;
+  --td-ink-label: #8b9196;
+  --td-open: #5ee08f;
+  --td-closing: #f5b544;
+  --td-opening: #6aa8ff;
+  --td-closed: #f07171;
+  --td-overnight: #b4a6ff;
 }
 
-/* Hero section styling */
+/* VitePress's own variables, mapped onto the tokens for both themes */
+:root,
+.dark {
+  --vp-c-bg: var(--td-ground);
+  --vp-c-bg-alt: var(--td-ground);
+  --vp-c-bg-soft: var(--td-surface);
+  --vp-c-bg-elv: var(--td-surface);
+  --vp-c-divider: var(--td-hair);
+  --vp-c-border: var(--td-line);
+  --vp-c-gutter: var(--td-hair);
+
+  --vp-c-text-1: var(--td-ink);
+  --vp-c-text-2: var(--td-ink-muted);
+  --vp-c-text-3: var(--td-ink-label);
+
+  --vp-c-brand-1: var(--td-open);
+  --vp-c-brand-2: var(--td-open);
+  --vp-c-brand-3: var(--td-open);
+  --vp-c-brand-soft: color-mix(in srgb, var(--td-open) 12%, transparent);
+
+  --vp-c-tip-1: var(--td-opening);
+  --vp-c-tip-soft: color-mix(in srgb, var(--td-opening) 8%, transparent);
+  --vp-c-warning-1: var(--td-closing);
+  --vp-c-warning-soft: color-mix(in srgb, var(--td-closing) 8%, transparent);
+  --vp-c-danger-1: var(--td-closed);
+  --vp-c-danger-soft: color-mix(in srgb, var(--td-closed) 8%, transparent);
+  --vp-c-note-1: var(--td-ink-muted);
+  --vp-c-default-soft: var(--td-raised);
+
+  --vp-code-color: var(--td-ink);
+  --vp-code-link-color: var(--td-ink);
+  --vp-code-link-hover-color: var(--td-ink);
+  --vp-code-bg: var(--td-raised);
+  --vp-code-block-bg: var(--td-surface);
+
+  --vp-home-hero-name-color: var(--td-ink-label);
+  --vp-home-hero-image-background-image: none;
+
+  --vp-button-brand-border: var(--td-open);
+  --vp-button-brand-text: var(--td-open);
+  --vp-button-brand-bg: transparent;
+  --vp-button-brand-hover-border: var(--td-open);
+  --vp-button-brand-hover-text: var(--td-ground);
+  --vp-button-brand-hover-bg: var(--td-open);
+  --vp-button-brand-active-border: var(--td-open);
+  --vp-button-brand-active-text: var(--td-ground);
+  --vp-button-brand-active-bg: var(--td-open);
+  --vp-button-alt-border: var(--td-line);
+  --vp-button-alt-text: var(--td-ink);
+  --vp-button-alt-bg: transparent;
+  --vp-button-alt-hover-border: var(--td-ink);
+  --vp-button-alt-hover-text: var(--td-ink);
+  --vp-button-alt-hover-bg: transparent;
+
+  --vp-local-search-bg: var(--td-ground);
+  --vp-local-search-result-bg: var(--td-surface);
+  --vp-local-search-highlight-bg: var(--td-open);
+  --vp-local-search-highlight-text: var(--td-ground);
+}
+
+/* ---------- Square corners, hairlines, no shadows ---------- */
+
+.VPButton,
+.VPFeature,
+.VPFeature .icon,
+.custom-block,
+.vp-doc div[class*='language-'],
+.vp-code-group .tabs,
+.vp-doc :not(pre) > code,
+.vp-doc img,
+.VPLocalSearchBox .shell,
+.VPLocalSearchBox .result,
+.VPNavBarSearchButton,
+.DocSearch-Button,
+.VPSwitchAppearance {
+  border-radius: 0 !important;
+}
+
+.VPNav,
+.VPLocalNav,
+.VPSidebar,
+.VPNavBar.has-sidebar .content-body,
+.VPLocalSearchBox .shell {
+  box-shadow: none !important;
+}
+
+/* ---------- Navigation ---------- */
+
+.VPNavBarTitle .title {
+  font-family: var(--vp-font-family-mono);
+  font-size: 15px;
+  font-weight: 500;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.VPNavBarMenuLink,
+.VPNavBarMenuGroup .text,
+.VPNavScreenMenuLink {
+  font-size: 12px !important;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.VPNavBarMenuLink.active {
+  color: var(--td-ink) !important;
+}
+
+.VPSidebarItem.level-0 > .item > .text,
+.VPSidebarItem.level-0 > .item > .VPLink > .text {
+  font-size: 11px;
+  font-weight: 400;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--td-ink-label);
+}
+
+.VPSidebarItem.is-active > .item .text {
+  color: var(--td-ink) !important;
+}
+
+.VPSidebarItem.is-active > .item .indicator {
+  background-color: var(--td-open);
+}
+
+/* ---------- Home ---------- */
+
 .VPHero .name {
-  font-family: 'JetBrains Mono', monospace !important;
+  font-family: var(--vp-font-family-mono);
+  font-size: 13px !important;
+  line-height: 1.6 !important;
+  font-weight: 400;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.VPHero .name::before {
+  content: '[ ';
+}
+
+.VPHero .name::after {
+  content: ' ]';
+}
+
+.VPHero .text {
+  margin-top: 16px;
+  font-family: var(--td-display);
+  font-weight: 500;
+  letter-spacing: -0.025em;
+  line-height: 1.02 !important;
 }
 
 .VPHero .tagline {
-  font-family: 'JetBrains Mono', monospace !important;
+  font-size: 15px !important;
+  line-height: 1.7 !important;
 }
 
-/* Code blocks */
-.vp-code-group .tabs label,
-.vp-code-group .blocks,
-div[class*='language-'] {
-  font-family: 'JetBrains Mono', monospace !important;
+.VPFeature {
+  background: var(--td-surface) !important;
+  border: 1px solid var(--td-line) !important;
 }
 
-/* Tables - cleaner look */
+.VPFeature .title {
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.VPFeature .details {
+  font-size: 13px !important;
+  line-height: 1.7 !important;
+}
+
+/* ---------- Pages ---------- */
+
+.vp-doc h1,
+.vp-doc h2 {
+  font-family: var(--td-display);
+  font-weight: 500;
+  letter-spacing: -0.02em;
+}
+
+.vp-doc h1 {
+  font-size: 40px;
+  line-height: 1.05;
+}
+
+.vp-doc h2 {
+  border-top-color: var(--td-hair);
+}
+
+.vp-doc h3,
+.vp-doc h4 {
+  font-weight: 500;
+}
+
+.vp-doc p,
+.vp-doc li {
+  font-size: 14px;
+  line-height: 1.75;
+}
+
+.vp-doc a {
+  color: var(--td-ink);
+  text-decoration: underline;
+  text-decoration-color: var(--td-line);
+  text-underline-offset: 4px;
+}
+
+.vp-doc a:hover {
+  color: var(--td-ink);
+  text-decoration-color: var(--td-ink);
+}
+
 .vp-doc table {
-  border-collapse: collapse;
+  display: table;
   width: 100%;
-  margin: 1.5rem 0;
+  border-collapse: collapse;
+}
+
+.vp-doc tr,
+.vp-doc tr:nth-child(2n) {
+  background: transparent;
 }
 
 .vp-doc th {
-  background-color: var(--vp-c-bg-soft);
-  font-weight: 600;
+  background: transparent;
+  font-size: 11px;
+  font-weight: 400;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--td-ink-label);
 }
 
 .vp-doc th,
 .vp-doc td {
-  padding: 0.75rem 1rem;
-  border: 1px solid var(--vp-c-divider);
+  border: 0;
+  border-bottom: 1px solid var(--td-hair);
+  padding: 10px 12px;
+  font-size: 13px;
 }
 
-/* Market status colors */
-.market-open {
-  color: #22c55e;
-  font-weight: 600;
+/* Callouts: a coloured rule on the left, label in caps */
+.custom-block {
+  border: 1px solid var(--td-line);
+  border-left-width: 3px;
 }
 
-.market-closed {
-  color: #ef4444;
-  font-weight: 600;
+.custom-block.tip { border-left-color: var(--td-opening); }
+.custom-block.info { border-left-color: var(--td-ink-label); }
+.custom-block.warning { border-left-color: var(--td-closing); }
+.custom-block.danger { border-left-color: var(--td-closed); }
+
+.custom-block .custom-block-title {
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
 }
 
-.market-soon {
-  color: #f59e0b;
-  font-weight: 600;
-}
+/* Market status words used in the guides */
+.market-open { color: var(--td-open); font-weight: 500; }
+.market-closed { color: var(--td-closed); font-weight: 500; }
+.market-soon { color: var(--td-closing); font-weight: 500; }
 
-/* Screenshot placeholders */
-img[alt*="SCREENSHOT"] {
-  border: 2px dashed var(--vp-c-divider);
-  border-radius: 8px;
-  padding: 2rem;
-  background: var(--vp-c-bg-soft);
-  min-height: 200px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
-
-/* Navigation improvements */
-.VPNavBarTitle .title {
-  font-weight: 700;
-  font-family: 'JetBrains Mono', monospace !important;
-}
-
-/* Sidebar styling */
-.VPSidebar .group {
-  font-family: 'JetBrains Mono', monospace !important;
+/* Screenshots: hairline frame */
+.vp-doc img {
+  border: 1px solid var(--td-line);
 }
 
 /* Smaller images for specific screenshots */
