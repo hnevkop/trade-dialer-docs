@@ -1,5 +1,7 @@
 # Trade Dialer Documentation
 
+[![mcptry](https://mcptry.com/badge/com.trade-dialer/market-hours)](https://mcptry.com/servers/com.trade-dialer/market-hours)
+
 Documentation site for [Trade Dialer](https://www.trade-dialer.com) — a free global stock market tracker.
 
 **Live Documentation:** [https://hnevkop.github.io/trade-dialer-docs](https://hnevkop.github.io/trade-dialer-docs)
