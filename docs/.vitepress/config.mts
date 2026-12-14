@@ -82,6 +82,12 @@ export default defineConfig({
         items: [
           { text: 'AI Assistants (MCP)', link: '/mcp-server' }
         ]
+      },
+      {
+        text: 'About',
+        items: [
+          { text: 'Project History', link: '/history' }
+        ]
       }
     ],
 
